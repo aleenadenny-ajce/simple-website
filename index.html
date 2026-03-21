@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Professional Website</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    nav {
+        background: #222;
+        padding: 15px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+    }
+
+    nav ul li {
+        margin: 0 20px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover {
+        color: #00c3ff;
+    }
+
+    section {
+        padding: 100px 20px;
+        min-height: 100vh;
+        text-align: center;
+    }
+
+    #home { background: #f4f4f4; }
+    #about { background: #e6f2ff; }
+    #services { background: #fff8dc; }
+    #contact { background: #e8ffe8; }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: #333;
+    }
+
+    p {
+        max-width: 800px;
+        margin: auto;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #007BFF;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    .btn:hover {
+        background: #0056b3;
+    }
+
+    .card-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 10px;
+        width: 250px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        border-radius: 10px;
+    }
+
+    input, textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: #222;
+        color: white;
+        border: none;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Welcome to Our Website</h1>
+    <p>
+        We provide innovative digital solutions to help businesses grow online. 
+        Our platform is designed using modern technologies and deployed using serverless architecture 
+        for high performance, scalability, and reliability.
+    </p>
+
+    <h2>Why Choose Us?</h2>
+    <p>
+        Our team focuses on delivering high-quality services with a user-friendly approach. 
+        We ensure fast loading websites, secure infrastructure, and seamless user experience.
+    </p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Fast Performance</h3>
+            <p>Optimized websites with high speed and efficiency.</p>
+        </div>
+        <div class="card">
+            <h3>Secure</h3>
+            <p>We ensure your data is protected with modern security.</p>
+        </div>
+        <div class="card">
+            <h3>Scalable</h3>
+            <p>Grow your business without worrying about infrastructure.</p>
+        </div>
+    </div>
+
+    <a href="#services" class="btn">Explore Services</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About Us</h1>
+    <p>
+        We are a team of passionate developers and designers dedicated to building modern web applications. 
+        Our expertise includes frontend development, backend integration, and cloud deployment.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        To provide affordable and efficient web solutions using serverless technologies and no-code tools, 
+        making development accessible to everyone.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+        To become a leading provider of innovative web solutions that empower individuals and businesses worldwide.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h1>Our Services</h1>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>We create responsive and modern websites using HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="card">
+            <h3>Cloud Deployment</h3>
+            <p>Deploy websites using serverless platforms like AWS and Cloudflare.</p>
+        </div>
+        <div class="card">
+            <h3>No-Code Solutions</h3>
+            <p>Build applications quickly using tools like Wix and Google Sites.</p>
+        </div>
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Design clean and attractive user interfaces for better experience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h1>Contact Us</h1>
+    <p>
+        Have any questions or want to work with us? Fill out the form below and we will get back to you soon.
+    </p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea rows="5" placeholder="Your Message"></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p>Email: info@mywebsite.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 My Website | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
